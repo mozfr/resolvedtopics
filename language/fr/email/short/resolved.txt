@@ -1,0 +1,12 @@
+Subject: {RESOLVED_BY_USER} a marqué votre message comme résolution d’un sujet
+
+Bonjour {USERNAME},
+
+{RESOLVED_BY_USER} de {SITENAME} a marqué un de vos messages comme résolution d’un sujet.
+
+{TOPIC_TITLE}
+
+Gérez vos préférences de notification dans le Panneau de l’utilisateur :
+{U_NOTIFICATION_SETTINGS}
+
+{EMAIL_SIG}
